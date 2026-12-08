@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>HBnB</title>
+  <rect width="64" height="64" rx="12" fill="#FF5A5F"/>
+  <path fill="#FFFFFF" d="M32 10 8 32h7v22h15V39h5v15h15V32h7L33 10a1 1 0 0 0-1 0Zm0 8 15 14h-5v17h-5V34H26v15h-5V32h-5Z"/>
+</svg>

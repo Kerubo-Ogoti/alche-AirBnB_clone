@@ -83,6 +83,12 @@ Run the unit tests using:
 bash
 python3 -m unittest discover tests
 
+Static pages
+
+The `web_static/` directory contains the HTML and CSS prototypes for the
+project's static front end. Open `web_static/8-index.html` in a browser to view
+the latest page; the earlier numbered pages show each preceding layout step.
+
 License
 
 This project was created for educational purposes.

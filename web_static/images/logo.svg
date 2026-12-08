@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 80">
+  <title>HBnB</title>
+  <path fill="#FF5A5F" d="M37 9 5 38h9v31h20V49h8v20h20V38h9L39 9a2 2 0 0 0-2 0Zm0 10 18 17H50v31H43V42H28v25h-7V36h-5Z"/>
+  <text x="82" y="58" fill="#484848" font-family="Arial, sans-serif" font-size="48" font-weight="700">HBnB</text>
+</svg>
